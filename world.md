@@ -68,7 +68,7 @@ Wild magic pools and portals are scattered across the world. See the [Timeline](
 
 - **Tharizdun** — Bored, he seeded the world with wild magic, and made more when the major gods petitioned him.
 - **The goddess of Mercy** — As more people prayed to her, the darkness began to subside.
-- **The fire goddess** — She granted the Golden Empire its columns of fire.
+- **Delia (D'Lia), the fire goddess** — She granted the Golden Empire its columns of fire. Wildfire worships her.
 - **The gods of water and fire** — Their worshippers once divided Caerdal.
 - **The god of discovery** — Temples to this god were raised across coastal towns and villages in the Sailing Age.
 - **Constance** — Kierdell has a cathedral dedicated to Constance. Little else is known.
