@@ -64,7 +64,7 @@ These are smaller hooks: personal threads from the adventurers' own backstories,
 
 - **[Ashwalker]({{ '/dossiers/' | relative_url }}#ashwalker)** — He once wore a device that compelled his actions, and the Wayfarer badge brought it back to him. Who controlled him? Are they still out there?
 - **[Barbara]({{ '/dossiers/' | relative_url }}#barbara)** — She was a soldier before she joined the Compact. Whose army did she serve in, and why did she leave?
-- **[Bruin]({{ '/dossiers/' | relative_url }}#bruin)** — He has lost too many friends and is slow to make new ones. How did he lose them? He has also sworn to fight for those who can't fight for themselves, which may be why he cares about the Mossroots.
+- **[Bruin]({{ '/dossiers/' | relative_url }}#bruin)** — He has lost too many friends and is slow to make new ones. How did he lose them? He has also sworn to fight for those who can't fight for themselves.
 - **[Elurra]({{ '/dossiers/' | relative_url }}#elurra)** — She works to preserve a place of learning, and she is easily distracted by the promise of information. Which library, university or monastery does she serve? What would she risk for a book?
 - **[Jane Autumn]({{ '/dossiers/' | relative_url }}#jane-autumn)** — She probably ran away from a wealthy family, and she spent years in the wilderness experimenting with poisons. What did she test them on? Is her family looking for her? She also has no money, having spent it all on poisons.
 - **[Slaith]({{ '/dossiers/' | relative_url }}#slaith)** — Slaith would do anything for the other members of their hermitage, order or association, and would risk too much to uncover lost knowledge. Who are Slaith's people? Is the Ember Vault's library exactly the kind of temptation Slaith can't resist?
