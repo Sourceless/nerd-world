@@ -41,14 +41,14 @@ A muscular goliath who wears a helmet. A soldier by background, he fights with a
 
 A self-assured centaur whose horse half is a sandy colour. A former soldier who fights with rage and a charging hoof attack. Speaks Common and Common Sign Language.
 
-- **Session One:** Killed both Mossroots guards at the Ember Vault, the second with her hooves.
+- **Session One:** Killed both [Mossroots guards](#mossroots-guards) at the Ember Vault, the second with her hooves.
 
 ### Bruin {#bruin}
 *Half-orc barbarian. Lawful good. Played by Ally. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 The session notes describe Bruin as a large brown bear. He is polite and respectful, slow to make new friends after losing too many, and fights for those who can't fight for themselves. He believes in doing what he must and obeying just authority, though he would rather eat his armour than admit he is wrong. Speaks Common, Elvish, Hedge and Orc.
 
-- **Session One:** Slept outside while the rest of the party talked in the Compact's bar. He was shot by the Mossroots guards at the door of the Ember Vault.
+- **Session One:** Slept outside while the rest of the party talked in the Compact's bar. He was shot by the [Mossroots guards](#mossroots-guards) at the door of the Ember Vault.
 
 ### Elurra {#elurra}
 *Eladrin wizard of the Order of Scribes. Played by Lucy. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
@@ -121,7 +121,7 @@ Briefed the party before their trial. He suspected the Ash Wastes attackers were
 #### The Mossroots Leader *(name unknown)* {#mossroots-leader}
 *Ember Vault, Ash Wastes. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
-A goblin, larger than the others, who leads what is left of the Mossroots. They were willing to talk despite the deaths of two guards. They explained that the tribe came from the forest of Orail, was attacked *"during the darkness"*, and fled. **The party promised to ask the Compact for help.**
+A goblin, larger than the others, who leads what is left of the Mossroots. They were willing to talk despite the deaths of [two guards](#mossroots-guards). They explained that the tribe came from the forest of Orail, was attacked *"during the darkness"*, and fled. **The party promised to ask the Compact for help.**
 
 #### The Mossroots {#mossroots}
 *About 45 goblins: around 40 sick and 5 still able to stand.*
