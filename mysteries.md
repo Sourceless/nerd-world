@@ -6,7 +6,7 @@ permalink: /mysteries/
 
 # Unsolved Mysteries
 
-These are loose threads left by past sessions. Each one could be the hook for a future session. If you're a DM looking for a job to offer, start here.
+These are open questions and loose threads from past sessions. Each one could be the hook for a future session. If you're a DM looking for a job to offer, start here.
 
 Sessions are self-contained, so take only what you need. A mystery doesn't have to be solved in one go, or ever. If a session does answer one, record what was learned and move it to **Resolved** at the bottom of the page.
 
@@ -52,6 +52,32 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 - **Constance.** Kierdell has a cathedral to Constance. Who is Constance? Do they have any connection to the goddess of Mercy who ended the Darkness?
 - **Closed doors.** Parts of Kierdell are off-limits to anyone without the social standing to enter. What is behind them, and would a gold badge be enough to get in?
 - **The council of elders.** [Mara Venn]({{ '/dossiers/' | relative_url }}#mara-venn), [Dagna Rook]({{ '/dossiers/' | relative_url }}#dagna-rook) and [Pellin Thatch]({{ '/dossiers/' | relative_url }}#pellin-thatch) run the Compact. What do they actually want?
+
+---
+
+## Loose Threads
+
+These are smaller hooks: personal threads from the adventurers' own backstories, and details from past sessions that nobody followed up. A loose thread works well as a side scene, a complication, or the reason a particular character takes a job.
+
+### Character Threads
+*Taken from the PCs' character sheets. Check with the player before pulling on one.*
+
+- **[Ashwalker]({{ '/dossiers/' | relative_url }}#ashwalker)** — He once wore a device that compelled his actions, and the Wayfarer badge brought it back to him. Who controlled him? Are they still out there?
+- **[Barbara]({{ '/dossiers/' | relative_url }}#barbara)** — She was a soldier before she joined the Compact. Whose army did she serve in, and why did she leave?
+- **[Bruin]({{ '/dossiers/' | relative_url }}#bruin)** — He has lost too many friends and is slow to make new ones. How did he lose them? He has also sworn to fight for those who can't fight for themselves.
+- **[Elurra]({{ '/dossiers/' | relative_url }}#elurra)** — She works to preserve a place of learning, and she is easily distracted by the promise of information. Which library, university or monastery does she serve? What would she risk for a book?
+- **[Jane Autumn]({{ '/dossiers/' | relative_url }}#jane-autumn)** — She probably ran away from a wealthy family, and she spent years in the wilderness experimenting with poisons. What did she test them on? Is her family looking for her? She also has no money, having spent it all on poisons.
+- **[Slaith]({{ '/dossiers/' | relative_url }}#slaith)** — Slaith would do anything for the other members of their hermitage, order or association, and would risk too much to uncover lost knowledge. Who are Slaith's people? Is the Ember Vault's library exactly the kind of temptation Slaith can't resist?
+- **[Wildfire]({{ '/dossiers/' | relative_url }}#wildfire)** — Wildfire owes their life to the priest who took them in when their parents died. How did the parents die? Who was the priest, and where are they now? Wildfire worships Delia, the fire goddess, and belongs to an order that is functionally gone.
+
+### Session Threads
+*Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
+
+- **Nameless faces.** [The elf registrar]({{ '/dossiers/' | relative_url }}#registrar), [the Compact librarian]({{ '/dossiers/' | relative_url }}#librarian) and [the Mossroots leader]({{ '/dossiers/' | relative_url }}#mossroots-leader) have no names yet. The next DM to use them gets to name them.
+- **The elders, unseen.** [High Warden Mara Venn]({{ '/dossiers/' | relative_url }}#mara-venn), [Warden Dagna Rook]({{ '/dossiers/' | relative_url }}#dagna-rook) and [Warden Pellin Thatch]({{ '/dossiers/' | relative_url }}#pellin-thatch) were named, but the party never met them.
+- **Gold badges.** The party completed its trial and is eligible for gold badges. Has the Compact actually handed them out? Does a gold badge open any of the closed doors in Kierdell?
+- **Talk of home.** The night before they left, the party talked about their families and homes. The notes don't record what anyone said.
+- **The extra research.** Elurra went back to the Compact library on the morning they left, and visited the cathedral of Constance on arrival. What did she find?
 
 ---
 
