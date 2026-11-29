@@ -31,29 +31,29 @@ The session notes record the players' descriptions and a few character names, bu
 | Lucy | *Unconfirmed* | Not described in the notes. Lucy wrote the Session One notes. |
 
 ### Bruin
-*A large brown bear. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*A large brown bear. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Slept outside while the rest of the party talked in the Compact's bar.
 - Was shot by the Mossroots guards at the door of the Ember Vault.
 
 ### Barbie
-*Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Killed both Mossroots guards at the Ember Vault, the second with her hooves.
 
 ### Wildfire
-*A tall, winged red tiefling in red robes. Played by Laurence. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*A tall, winged red tiefling in red robes. Played by Laurence. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Comes from the Conclave of the Lost Light, the same order whose symbol is carved above the Ember Vault's door.
 - Flew over the bank of the Grey Wash to scout something moving there.
 
 ### Jane
-*A pale human. Probably played by Emma. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*A pale human. Probably played by Emma. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Saw the watching eyes during the second night in the Ash Wastes and heard them say *"go back."*
 
 ### Lucy's Character
-*Name and description unconfirmed. Played by Lucy, who wrote the Session One notes. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Name and description unconfirmed. Played by Lucy, who wrote the Session One notes. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Visited the cathedral of Constance before reporting to the Compact, and went back to the Compact library for more research on the morning they left.
 - Carries four throwing daggers.
@@ -79,24 +79,24 @@ The most senior of the Compact's three elders. Players have not yet met her.
 *Elder of the Compact. Kierdell.*
 
 #### Cecil
-*Porter. Kierdell. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Porter. Kierdell. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 A tiny hedgehog who greets new arrivals at the Compact headquarters and takes them to registration.
 
 #### The Registrar *(name unknown)*
-*Kierdell. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Kierdell. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 An elf who works in the registration office and hands out the recruits' forms.
 
 #### The Librarian *(name unknown)*
-*Compact library, Kierdell. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Compact library, Kierdell. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 Briefed the party before their trial. He suspected the Ash Wastes attackers were mountain goblins, warned that everything in the Wastes is poisonous, and suggested the unearthed structure might be a Conclave of the Lost Light base. The goblins turned out to come from the forest of Orail rather than the mountains, and the structure did prove to be a Conclave vault.
 
 ### The Mossroots Tribe
 
 #### The Mossroots Leader *(name unknown)*
-*Ember Vault, Ash Wastes. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Ember Vault, Ash Wastes. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 A goblin, larger than the others, who leads what is left of the Mossroots. They were willing to talk despite the deaths of two guards. They explained that the tribe came from the forest of Orail, was attacked *"during the darkness"*, and fled. **The party promised to ask the Compact for help.**
 

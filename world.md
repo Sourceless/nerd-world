@@ -47,7 +47,7 @@ Wild magic pools and portals are scattered across the world. See the [Timeline](
 
 ## Known Sites
 
-- **The Ember Vault** — A stone structure in the Ash Wastes, recently uncovered from the ash, with its top torn off. The symbol of the Conclave of the Lost Light is carved above the door. It holds old living quarters, a cafeteria, and books. As of [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }}), the Mossroots goblins were sheltering there.
+- **The Ember Vault** — A stone structure in the Ash Wastes, recently uncovered from the ash, with its top torn off. The symbol of the Conclave of the Lost Light is carved above the door. It holds old living quarters, a cafeteria, and books. As of [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }}), the Mossroots goblins were sheltering there.
 
 ---
 

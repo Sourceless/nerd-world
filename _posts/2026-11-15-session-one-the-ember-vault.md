@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Session One: The Ember Vault"
-date: 2026-11-21
+date: 2026-11-15
 dm: "Dan"
 players:
   - "Marc"
