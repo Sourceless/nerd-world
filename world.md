@@ -47,7 +47,7 @@ Wild magic pools and portals are scattered across the world. See the [Timeline](
 
 ## Known Sites
 
-- **The Ember Vault** — A stone structure in the Ash Wastes, recently uncovered from the ash, with its top torn off. The symbol of the Conclave of the Lost Light is carved above the door. It holds old living quarters, a cafeteria, and books. As of [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }}), the Mossroots goblins were sheltering there.
+- **The Ember Vault** — A stone structure in the Ash Wastes, recently uncovered from the ash, with its top torn off. The symbol of the Conclave of the Lost Light is carved above the door. It holds old living quarters, a cafeteria, and books. As of [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }}), the Mossroots goblins were sheltering there.
 
 ---
 
@@ -61,7 +61,7 @@ Wild magic pools and portals are scattered across the world. See the [Timeline](
 - **The Cult of Trevor** — A hedonistic cult on the rise. A new potion is sending fairies drunk, dancing, and into its ranks.
 - **The Crimson Priests** — Destroyed in the Great Sacrifice.
 - **The Wayfarers Compact** — An adventurers' guild headquartered in Kierdell and run by a council of three elders: High Warden Mara Venn, Warden Dagna Rook and Warden Pellin Thatch. Members wear a red badge with a gold compass wheel. Probationary members carry silver badges, and members who have completed a trial carry gold ones. The badge's magic is bound to its wearer and lets the Compact track them. A tablet of names in the headquarters atrium can locate any registered adventurer. The Compact pays for jobs and lets members requisition basic gear.
-- **The Conclave of the Lost Light** — An order with ancient roots. Its symbol marks the Ember Vault, and at least one living adventurer comes from it.
+- **The Conclave of the Lost Light** — An order with ancient roots. Its symbol marks the Ember Vault, and the adventurer Wildfire comes from it.
 - **The Mossroots** — A goblin tribe from the forest of Orail. They were driven out *"during the darkness"* and now number about 45, most of them sick from the Ash Wastes. They wear woven leaves, carry very sharp lacquered wooden weapons, and do not speak Goblin.
 
 ### Gods & Powers

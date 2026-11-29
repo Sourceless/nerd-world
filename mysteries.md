@@ -13,7 +13,7 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 ---
 
 ## The Ember Vault
-*Raised in: [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - **Why has it surfaced now?** The vault was recently uncovered from the ash. Who or what uncovered it?
 - **What tore its top off?** The roof is gone, and carved blocks are scattered across the Wastes leading toward it.
@@ -21,13 +21,13 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 - **What else is in its books?** The party only had time to learn the vault's name.
 
 ## The Conclave of the Lost Light
-*Raised in: [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
-- At least one adventurer comes from the Conclave, and an ancient Conclave vault has just been found. What is the Conclave today, and what was it when the vault was built?
+- Wildfire comes from the Conclave, and an ancient Conclave vault has just been found. What is the Conclave today, and what was it when the vault was built?
 - What light did they lose, and do they still have other vaults?
 
 ## The Mossroots
-*Raised in: [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - **What attacked them?** The tribe was driven out of the forest of Orail *"during the darkness."* The Darkness in the [Timeline]({{ '/timeline/' | relative_url }}) happened long ago. Either the Mossroots are very old, or something new has darkened Orail.
 - **Will the Compact help?** The party promised to ask the elders for aid on the tribe's behalf. How will the elders respond? Can the sick be cured, and where can around 45 goblins go?
@@ -36,13 +36,13 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 - **What do they think of the Wayfarers now?** Two of their guards died at the party's hands.
 
 ## The Ash Wastes
-*Raised in: [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Everything there is poisonous. Is that natural, a leftover from the Ash Age, or something to do with the Ember Vault?
 - **What was on the riverbank?** Something moved on the bank of the Grey Wash as the party landed, and nobody saw what it was. It may have been the Mossroots, or it may not.
 
 ## Kierdell and the Wayfarers Compact
-*Raised in: [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - **The tracking magic.** Wayfarer badge magic is bound to the person, not the badge. Can it be removed? Who else can read it? Has anyone ever vanished from the tablet of names?
 - **Constance.** Kierdell has a cathedral to Constance. Who is Constance? Do they have any connection to the goddess of Mercy who ended the Darkness?
