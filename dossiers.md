@@ -26,7 +26,7 @@ The whole party were probationary members of the Wayfarers Compact. Now that the
 | [Elurra](#elurra) | Lucy | Eladrin (Winter) | Wizard 2 (Order of Scribes) | Sage |
 | [Jane Autumn](#jane-autumn) | Emma | Human (variant) | Rogue 1 | Hermit |
 | [Slaith](#slaith) | Richard | Yuan-ti | Druid 2 (Circle of the Shepherd) | Hermit |
-| [Wildfire](#wildfire) | Laurence | Tiefling (winged) | *Unconfirmed* | *Unconfirmed* |
+| [Wildfire](#wildfire) | Laurence | Tiefling (variant, winged) | Wizard 2 (School of Evocation) | Acolyte |
 
 ### Ashwalker
 *Goliath fighter. Chaotic good. Played by Marc. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
@@ -77,10 +77,11 @@ A friendly snake and a former hermit who can call on spirit totems and speak wit
 - **Session One:** The notes don't record anything Slaith did individually.
 
 ### Wildfire
-*Winged tiefling. Played by Laurence. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
+*Tiefling wizard of the School of Evocation. Chaotic good. Played by Laurence. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
-A tall red tiefling in red robes, with wings. Wildfire comes from the Conclave of the Lost Light, the same order whose symbol is carved above the Ember Vault's door.
+A tall, winged tiefling in red robes, with copper skin, burning gold eyes and long, braided black hair. Wildfire was raised as an acolyte by the priest who took them in after their parents died, and believes they owe that priest their life. They worship **D'Lia**. They believe it is right to help bring about the changes the gods are always working in the world. They judge others harshly, and judge themselves even more harshly. Speaks Common, Draconic and Infernal.
 
+- **Affiliation:** The session notes say Wildfire comes from the Conclave of the Lost Light, the same order whose symbol is carved above the Ember Vault's door. Wildfire's character sheet names the **Crimson Priests**, an order the [Timeline]({{ '/timeline/' | relative_url }}) records as destroyed in the Great Sacrifice.
 - **Session One:** Flew over the bank of the Grey Wash to scout something moving there.
 
 ---
