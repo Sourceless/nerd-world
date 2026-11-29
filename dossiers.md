@@ -26,7 +26,7 @@ The session notes record the players' descriptions and a few character names, bu
 | Emma | Jane *(probable)* | A pale human. |
 | Laurence | Wildfire | A tall red tiefling in red robes, from the Conclave of the Lost Light. |
 | Ellie | Barbie *(probable)* | A centaur with a sandy-coloured horse half, and very self-assured. |
-| Richard | *Unconfirmed* | A friendly snake. |
+| Richard | Slaith | A friendly snake. |
 | Ally | Bruin *(probable)* | A large brown bear. |
 | Lucy | Elurra | Not described in the notes. Lucy wrote the Session One notes. |
 
@@ -34,6 +34,11 @@ The session notes record the players' descriptions and a few character names, bu
 *A muscular goliath who wears a helmet. Played by Marc. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Jumped ashore from the boat to look for whatever was moving on the bank of the Grey Wash, but didn't spot it.
+
+### Slaith
+*A friendly snake. Played by Richard. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
+
+- Took part in the Session One trial in the Ash Wastes. The notes don't record anything Slaith did individually.
 
 ### Bruin
 *A large brown bear. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
