@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Session Reports
+title: Session Records
 permalink: /sessions/
 ---
 
 <div class="site-wrapper">
-  <h1 style="font-family: 'Cinzel', serif; color: #d4af37; margin-bottom: 0.25em;">Session Reports</h1>
-  <p style="color: rgba(244,232,193,0.65); margin-bottom: 2rem; font-family: 'Cinzel', serif; font-size: 0.9rem; letter-spacing: 0.04em;">A record of every adventure in Nerd World</p>
+  <h1 style="font-family: 'Cinzel', serif; color: #d4af37; margin-bottom: 0.25em;">Session Records</h1>
+  <p style="color: rgba(244,232,193,0.65); margin-bottom: 2rem; font-family: 'Cinzel', serif; font-size: 0.9rem; letter-spacing: 0.04em;">A record of every adventure in Nerd World. For the people met along the way, see the <a href="{{ '/dossiers/' | relative_url }}">Dossiers</a>; for loose threads, see <a href="{{ '/mysteries/' | relative_url }}">Unsolved Mysteries</a>.</p>
 
   <div class="sessions-list">
     {% if site.posts.size > 0 %}

@@ -14,6 +14,8 @@ West Marches is different from a regular campaign. There's no DM who drives the 
 
 Every character in Nerd World is a **mercenary** — an adventurer who takes on jobs for gold. You can play any class, race, or background you like, but the reason your character shows up to a session is always the job. This keeps things simple: the party doesn't need to be old friends or share a destiny. The coin is enough.
 
+In Kierdell, mercenaries can find work through the **Wayfarers Compact**, an adventurers' guild. New members start on probation with a silver badge and earn a gold badge by completing a trial job. See [The World]({{ '/world/' | relative_url }}) for more.
+
 ---
 
 ## Suggesting Sessions
