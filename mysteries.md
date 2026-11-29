@@ -44,6 +44,7 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 ## Kierdell and the Wayfarers Compact
 *Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
+- **Ashwalker's flashback.** Receiving the Wayfarer badge reminded Ashwalker of a similar device that once compelled his actions. Who made it, and is the Compact's badge more than a tracker?
 - **The tracking magic.** Wayfarer badge magic is bound to the person, not the badge. Can it be removed? Who else can read it? Has anyone ever vanished from the tablet of names?
 - **Constance.** Kierdell has a cathedral to Constance. Who is Constance? Do they have any connection to the goddess of Mercy who ended the Darkness?
 - **Closed doors.** Parts of Kierdell are off-limits to anyone without the social standing to enter. What is behind them, and would a gold badge be enough to get in?

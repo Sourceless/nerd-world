@@ -58,7 +58,7 @@ Something moved on the bank as the party disembarked. Wildfire flew up to look, 
 
 It took a full day to push through thick scrub. On the first night, Elurra was on watch and saw a creature watching the camp from a distance. It never came closer. In the morning the party found **two sets of tracks** at that spot, and the tracks suggested both creatures were in poor health.
 
-During the second day, an unseen archer fired an arrow and shouted *"Go back!"* That night Jane saw the eyes again. A voice said *"go back"*, and then the watchers disappeared.
+During the second day, an unseen archer fired an arrow and shouted *"Go back!"* That night Jane Autumn saw the eyes again. A voice said *"go back"*, and then the watchers disappeared.
 
 On the third day the party came across scattered blocks of carved stone that all led one way. They followed the stones to a stone structure that had had its top torn off.
 
@@ -68,7 +68,7 @@ Two goblins stood guard at the entrance. They were the ones who had warned the p
 
 The party tried to convince them that they meant no harm. The attempt failed, and the goblins shot Bruin.
 
-A short fight followed. Barbie killed the first guard straight away, then killed the second with her hooves. Both guards were very weak. The first had only 4 hit points.
+A short fight followed. Barbara ("Barbie") killed the first guard straight away, then killed the second with her hooves. Both guards were very weak. The first had only 4 hit points.
 
 Their weapons were made entirely of lacquered wood, yet were extremely sharp. Long exposure to the Wastes appeared to have poisoned them.
 
