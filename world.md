@@ -59,9 +59,9 @@ Wild magic pools and portals are scattered across the world. See the [Timeline](
 - **The Union of Empires** — The empires, pirates included, signed agreements to keep trade and peace stable.
 - **The Pirates** — Territorial and quarrelsome, they reconsolidated in the Pirate Archipelago under Captain Kennet. Captain Fairweather, a Fae pirate, once protected trade between the Golden Sands and the Fae.
 - **The Cult of Trevor** — A hedonistic cult on the rise. A new potion is sending fairies drunk, dancing, and into its ranks.
-- **The Crimson Priests** — A priesthood destroyed in the Great Sacrifice. It was made up of several orders, much like the orders within a church. At least one of them, the Conclave of the Lost Light, still survives in some form.
+- **The Crimson Priests** — A priesthood destroyed in the Great Sacrifice. It was made up of several orders, much like the orders within a church. One of these was the Conclave of the Lost Light.
 - **The Wayfarers Compact** — An adventurers' guild headquartered in Kierdell and run by a council of three elders: High Warden Mara Venn, Warden Dagna Rook and Warden Pellin Thatch. Members wear a red badge with a gold compass wheel. Probationary members carry silver badges, and members who have completed a trial carry gold ones. The badge's magic is bound to its wearer and lets the Compact track them. A tablet of names in the headquarters atrium can locate any registered adventurer. The Compact pays for jobs and lets members requisition basic gear.
-- **The Conclave of the Lost Light** — An order of the Crimson Priests. Its symbol marks the Ember Vault, and the adventurer Wildfire comes from it.
+- **The Conclave of the Lost Light** — An order of the Crimson Priests. It is functionally gone, but artifacts of its existence remain. The Ember Vault is one of them. The adventurer Wildfire comes from it.
 - **The Mossroots** — A goblin tribe from the forest of Orail. They were driven out *"during the darkness"* and now number about 45, most of them sick from the Ash Wastes. They wear woven leaves, carry very sharp lacquered wooden weapons, and do not speak Goblin.
 
 ### Gods & Powers
