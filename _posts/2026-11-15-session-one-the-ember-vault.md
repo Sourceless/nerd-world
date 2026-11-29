@@ -16,7 +16,7 @@ xp_awarded: 300
 tags: [wayfarers-compact, ash-wastes, ember-vault, goblins, trial]
 ---
 
-Six probationary members of the Wayfarers Compact were sent into the Ash Wastes to find out why goblins had been attacking travellers there. They found the Mossroots, a sick and dwindling goblin tribe sheltering in a long-buried vault of the Conclave of the Lost Light. Two Mossroots guards were killed, and the party then made peace with the rest of the tribe.
+Six probationary members of the Wayfarers Compact were sent into the Ash Wastes to find out why goblins had been attacking travellers there. They found the [Mossroots]({{ '/dossiers/' | relative_url }}#mossroots-tribe), a sick and dwindling goblin tribe sheltering in a long-buried vault of the Conclave of the Lost Light. Two Mossroots guards were killed, and the party then made peace with the rest of the tribe.
 
 ---
 
@@ -24,19 +24,19 @@ Six probationary members of the Wayfarers Compact were sent into the Ash Wastes 
 
 Each member of the party held a letter of trial acceptance from the **Wayfarers Compact**, an adventurers' guild headquartered in Kierdell. They arrived in the city separately over the course of a single day.
 
-Before reporting to the Compact, Elurra visited the **cathedral of Constance** and took notes. Some parts of the city were closed to them because they lacked the social standing to enter. In Kierdell, only Wayfarers and the city guard may carry weapons. Wayfarers are recognised by a red badge bearing a gold compass wheel.
+Before reporting to the Compact, [Elurra]({{ '/dossiers/' | relative_url }}#elurra) visited the **cathedral of Constance** and took notes. Some parts of the city were closed to them because they lacked the social standing to enter. In Kierdell, only Wayfarers and the city guard may carry weapons. Wayfarers are recognised by a red badge bearing a gold compass wheel.
 
 ## The Wayfarers Compact
 
-The party gathered at the guild headquarters. Cecil, a tiny hedgehog porter, led them to registration, where an elf gave them forms to fill out.
+The party gathered at the guild headquarters. [Cecil]({{ '/dossiers/' | relative_url }}#cecil), a tiny hedgehog porter, led them to registration, where [an elf]({{ '/dossiers/' | relative_url }}#registrar) gave them forms to fill out.
 
 Each recruit received a **silver Wayfarer badge**. The badge's magic can track the person who wears it. That magic is bound to the person, not to the badge. A tablet of names on the atrium wall lets anyone locate or check on a registered adventurer by touching their name. A recruit earns a **gold badge** by completing a trial.
 
 The Compact is governed by a council of three elders:
 
-- High Warden Mara Venn
-- Warden Dagna Rook
-- Warden Pellin Thatch
+- [High Warden Mara Venn]({{ '/dossiers/' | relative_url }}#mara-venn)
+- [Warden Dagna Rook]({{ '/dossiers/' | relative_url }}#dagna-rook)
+- [Warden Pellin Thatch]({{ '/dossiers/' | relative_url }}#pellin-thatch)
 
 ## The Trial
 
@@ -44,31 +44,31 @@ The Compact is governed by a council of three elders:
 
 The party could requisition any basic gear. Each member received a potion of healing.
 
-In the Compact's library, the librarian suggested the creatures were probably **mountain goblins**. He said that everything in the Ash Wastes is poisonous. He also said the structure had recently been uncovered from the ash and might be an ancient base of the **Conclave of the Lost Light**.
+In the Compact's library, [the librarian]({{ '/dossiers/' | relative_url }}#librarian) suggested the creatures were probably **mountain goblins**. He said that everything in the Ash Wastes is poisonous. He also said the structure had recently been uncovered from the ash and might be an ancient base of the **Conclave of the Lost Light**.
 
-The party spent the evening in the bar talking about family and home. Bruin slept outside.
+The party spent the evening in the bar talking about family and home. [Bruin]({{ '/dossiers/' | relative_url }}#bruin) slept outside.
 
 ## Down the Grey Wash
 
 The next morning, Elurra went back to the library for more research before the group left from the docks. The journey down the **Grey Wash** took two days. Around midday on the second day, the landscape started to turn grey.
 
-Something moved on the bank as the party disembarked. Wildfire flew up to look, and Ashwalker jumped ashore, but neither of them saw it clearly. The party did find tracks heading roughly in the direction they needed to go, and decided to follow them.
+Something moved on the bank as the party disembarked. [Wildfire]({{ '/dossiers/' | relative_url }}#wildfire) flew up to look, and [Ashwalker]({{ '/dossiers/' | relative_url }}#ashwalker) jumped ashore, but neither of them saw it clearly. The party did find tracks heading roughly in the direction they needed to go, and decided to follow them.
 
 ## Into the Ash Wastes
 
 It took a full day to push through thick scrub. On the first night, Elurra was on watch and saw a creature watching the camp from a distance. It never came closer. In the morning the party found **two sets of tracks** at that spot, and the tracks suggested both creatures were in poor health.
 
-During the second day, an unseen archer fired an arrow and shouted *"Go back!"* That night Jane Autumn saw the eyes again. A voice said *"go back"*, and then the watchers disappeared.
+During the second day, an unseen archer fired an arrow and shouted *"Go back!"* That night [Jane Autumn]({{ '/dossiers/' | relative_url }}#jane-autumn) saw the eyes again. A voice said *"go back"*, and then the watchers disappeared.
 
 On the third day the party came across scattered blocks of carved stone that all led one way. They followed the stones to a stone structure that had had its top torn off.
 
 ## The Guards at the Door
 
-Two goblins stood guard at the entrance. They were the ones who had warned the party off, and they said, *"This is our land now."* They did not speak Goblin. They wore woven leaves and were visibly very sick.
+[Two goblins]({{ '/dossiers/' | relative_url }}#mossroots-guards) stood guard at the entrance. They were the ones who had warned the party off, and they said, *"This is our land now."* They did not speak Goblin. They wore woven leaves and were visibly very sick.
 
 The party tried to convince them that they meant no harm. The attempt failed, and the goblins shot Bruin.
 
-A short fight followed. Barbara ("Barbie") killed the first guard straight away, then killed the second with her hooves. Both guards were very weak. The first had only 4 hit points.
+A short fight followed. [Barbara]({{ '/dossiers/' | relative_url }}#barbara) ("Barbie") killed the first guard straight away, then killed the second with her hooves. Both guards were very weak. The first had only 4 hit points.
 
 Their weapons were made entirely of lacquered wood, yet were extremely sharp. Long exposure to the Wastes appeared to have poisoned them.
 
@@ -80,7 +80,7 @@ Another attempt at persuasion failed. The party put down their weapons and were 
 
 ## The Mossroots
 
-The leader was a larger goblin who wanted to know what had happened to the two guards outside, but was willing to talk. The goblins were the **Mossroots tribe** from the **forest of Orail**. They had been attacked *"during the darkness"* and had fled. About 40 of them were now sick, and only 5 were still well enough to stand. They had been stealing food only to survive.
+The [leader]({{ '/dossiers/' | relative_url }}#mossroots-leader) was a larger goblin who wanted to know what had happened to the two guards outside, but was willing to talk. The goblins were the **Mossroots tribe** from the **forest of Orail**. They had been attacked *"during the darkness"* and had fled. About 40 of them were now sick, and only 5 were still well enough to stand. They had been stealing food only to survive.
 
 The party promised to ask the Wayfarers Compact to help get the Mossroots out of the Wastes. They then brought the goblins back on their raft.
 

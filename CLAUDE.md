@@ -39,6 +39,8 @@ All fields except `layout`, `title`, and `date` are optional but render in the p
 - `dossiers.md` (`/dossiers/`) records PCs and NPCs, built only from what session reports establish.
 - `mysteries.md` (`/mysteries/`) lists open threads for future DMs. Move a thread to **Resolved** once a session answers it.
 - When adding a session report, also update `world.md`, `dossiers.md` and `mysteries.md` with anything new. Write reports in a neutral, third-person voice.
+- Every dossier heading has an explicit kramdown ID, for example `### Ashwalker {#ashwalker}`. Give new entries one too.
+- In session reports, link the first mention of each PC or NPC to their dossier, wiki-style: `[Ashwalker]({{ '/dossiers/' | relative_url }}#ashwalker)`. If someone in a report has no dossier entry, add one.
 
 Each static page (`rules.md`, `characters.md`, etc.) uses `layout: page` which wraps content in a `.parchment` div (cream background, crimson headings). `index.md` uses `layout: home` for the dark hero + quickstart layout. `sessions.md` uses `layout: default` (no parchment) to render the post listing against the dark background.
 
