@@ -23,7 +23,7 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 ## The Conclave of the Lost Light
 *Raised in: [Session One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
 
-- At least one adventurer comes from the Conclave, and an ancient Conclave vault has just been found. What is the Conclave today, and what was it when the vault was built?
+- Wildfire comes from the Conclave, and an ancient Conclave vault has just been found. What is the Conclave today, and what was it when the vault was built?
 - What light did they lose, and do they still have other vaults?
 
 ## The Mossroots

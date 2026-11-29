@@ -23,8 +23,8 @@ The session notes record the players' descriptions and a few character names, bu
 | Player | Character | Description |
 |---|---|---|
 | Marc | *Unconfirmed* | A muscular goliath who wears a helmet. |
-| Emma | *Unconfirmed* | A pale human. |
-| Laurence | *Unconfirmed* | A tall red tiefling in red robes, from the Conclave of the Lost Light. |
+| Emma | Jane *(probable)* | A pale human. |
+| Laurence | Wildfire | A tall red tiefling in red robes, from the Conclave of the Lost Light. |
 | Ellie | Barbie *(probable)* | A centaur with a sandy-coloured horse half, and very self-assured. |
 | Richard | *Unconfirmed* | A friendly snake. |
 | Ally | Bruin *(probable)* | A large brown bear. |
@@ -41,22 +41,19 @@ The session notes record the players' descriptions and a few character names, bu
 - Killed both Mossroots guards at the Ember Vault, the second with her hooves.
 
 ### Wildfire
-*Has wings and can fly. Player unconfirmed. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
-
-- Flew over the bank of the Grey Wash to scout something moving there.
-
-### Jane
-*Player unconfirmed. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
-
-- Saw the watching eyes during the second night in the Ash Wastes and heard them say *"go back."*
-
-### The Conclave Tiefling *(Laurence)*
-*Name unconfirmed. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+*A tall, winged red tiefling in red robes. Played by Laurence. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
 
 - Comes from the Conclave of the Lost Light, the same order whose symbol is carved above the Ember Vault's door.
 - Visited the cathedral of Constance and the Compact library before the journey.
 - Carries four throwing daggers.
+- Flew over the bank of the Grey Wash to scout something moving there.
+- On watch during the first night in the Ash Wastes, spotted a creature watching the camp.
 - Read the vault's books and learned the name *Ember Vault*.
+
+### Jane
+*A pale human. Probably played by Emma. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+
+- Saw the watching eyes during the second night in the Ash Wastes and heard them say *"go back."*
 
 ---
 
