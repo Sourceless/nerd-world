@@ -52,7 +52,7 @@ The party spent the evening in the bar talking about family and home. Bruin slep
 
 The next morning, Lucy's character went back to the library for more research before the group left from the docks. The journey down the **Grey Wash** took two days. Around midday on the second day, the landscape started to turn grey.
 
-Something moved on the bank as the party disembarked. Wildfire flew up to look, and another member of the party jumped ashore, but neither of them saw it clearly. The party did find tracks heading roughly in the direction they needed to go, and decided to follow them.
+Something moved on the bank as the party disembarked. Wildfire flew up to look, and Ash Walker jumped ashore, but neither of them saw it clearly. The party did find tracks heading roughly in the direction they needed to go, and decided to follow them.
 
 ## Into the Ash Wastes
 
