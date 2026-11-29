@@ -28,7 +28,7 @@ The session notes record the players' descriptions and a few character names, bu
 | Ellie | Barbie *(probable)* | A centaur with a sandy-coloured horse half, and very self-assured. |
 | Richard | *Unconfirmed* | A friendly snake. |
 | Ally | Bruin *(probable)* | A large brown bear. |
-| Lucy | *Unconfirmed* | Not described in the notes. Lucy wrote the Session One notes. |
+| Lucy | Elurra | Not described in the notes. Lucy wrote the Session One notes. |
 
 ### Ashwalker
 *A muscular goliath who wears a helmet. Played by Marc. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
@@ -57,8 +57,8 @@ The session notes record the players' descriptions and a few character names, bu
 
 - Saw the watching eyes during the second night in the Ash Wastes and heard them say *"go back."*
 
-### Lucy's Character
-*Name and description unconfirmed. Played by Lucy, who wrote the Session One notes. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
+### Elurra
+*Description unconfirmed. Played by Lucy, who wrote the Session One notes. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Visited the cathedral of Constance before reporting to the Compact, and went back to the Compact library for more research on the morning they left.
 - Carries four throwing daggers.
