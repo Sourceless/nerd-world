@@ -24,7 +24,7 @@ The map is still being drawn as adventurers explore. What the history tells us s
 - **The Caldera** is a vast crater, said to be the body of a dragon that exploded after swallowing a witch who rained fire from the sky.
 - **The Lonely Mountain** is home to the chaos dragons. The last of them set its peak on fire.
 - **The Golden Sands** is a desert, home to nomads and traders, and the site of the largest known pool of wild magic.
-- **The Orail lands** produce surplus agriculture, which they trade with Caerdal (Kierdell). They include the **forest of Orail**, former home of the Mossroots goblins.
+- **The Orail lands** produce surplus agriculture, which they trade with Caerdal (Kierdell). They include the **forest of Orail**, former home of the [Mossroots]({{ '/dossiers/' | relative_url }}#mossroots-tribe) goblins.
 - **The Grey Wash** is a river that runs from Kierdell's docks down to the Ash Wastes, about two days by boat. The land turns grey as you near the Wastes.
 - **The Ash Wastes** are a grey, ash-choked land of thick scrub, where everything is poisonous. Creatures that live there for long fall sick. The Ember Vault was recently uncovered here.
 - **A small island in a lake** holds a portal to the Feywild.
@@ -59,16 +59,16 @@ Wild magic pools and portals are scattered across the world. See the [Timeline](
 - **The Union of Empires** — The empires, pirates included, signed agreements to keep trade and peace stable.
 - **The Pirates** — Territorial and quarrelsome, they reconsolidated in the Pirate Archipelago under Captain Kennet. Captain Fairweather, a Fae pirate, once protected trade between the Golden Sands and the Fae.
 - **The Cult of Trevor** — A hedonistic cult on the rise. A new potion is sending fairies drunk, dancing, and into its ranks.
-- **The Crimson Priests** — Destroyed in the Great Sacrifice.
-- **The Wayfarers Compact** — An adventurers' guild headquartered in Kierdell and run by a council of three elders: High Warden Mara Venn, Warden Dagna Rook and Warden Pellin Thatch. Members wear a red badge with a gold compass wheel. Probationary members carry silver badges, and members who have completed a trial carry gold ones. The badge's magic is bound to its wearer and lets the Compact track them. A tablet of names in the headquarters atrium can locate any registered adventurer. The Compact pays for jobs and lets members requisition basic gear.
-- **The Conclave of the Lost Light** — An order with ancient roots. Its symbol marks the Ember Vault, and the adventurer Wildfire comes from it.
-- **The Mossroots** — A goblin tribe from the forest of Orail. They were driven out *"during the darkness"* and now number about 45, most of them sick from the Ash Wastes. They wear woven leaves, carry very sharp lacquered wooden weapons, and do not speak Goblin.
+- **The Crimson Priests** — A priesthood destroyed in the Great Sacrifice. It was made up of several orders, much like the orders within a church. One of these was the Conclave of the Lost Light.
+- **The Wayfarers Compact** — An adventurers' guild headquartered in Kierdell and run by a council of three elders: [High Warden Mara Venn]({{ '/dossiers/' | relative_url }}#mara-venn), [Warden Dagna Rook]({{ '/dossiers/' | relative_url }}#dagna-rook) and [Warden Pellin Thatch]({{ '/dossiers/' | relative_url }}#pellin-thatch). Members wear a red badge with a gold compass wheel. Probationary members carry silver badges, and members who have completed a trial carry gold ones. The badge's magic is bound to its wearer and lets the Compact track them. A tablet of names in the headquarters atrium can locate any registered adventurer. The Compact pays for jobs and lets members requisition basic gear.
+- **The Conclave of the Lost Light** — An order of the Crimson Priests. It is functionally gone, but artifacts of its existence remain. The Ember Vault is one of them. The adventurer [Wildfire]({{ '/dossiers/' | relative_url }}#wildfire) comes from it.
+- **The Mossroots** — A goblin tribe ([dossier]({{ '/dossiers/' | relative_url }}#mossroots-tribe)) from the forest of Orail. They were driven out *"during the darkness"* and now number about 45, most of them sick from the Ash Wastes. They wear woven leaves, carry very sharp lacquered wooden weapons, and do not speak Goblin.
 
 ### Gods & Powers
 
 - **Tharizdun** — Bored, he seeded the world with wild magic, and made more when the major gods petitioned him.
 - **The goddess of Mercy** — As more people prayed to her, the darkness began to subside.
-- **The fire goddess** — She granted the Golden Empire its columns of fire.
+- **Delia (D'Lia), the fire goddess** — She granted the Golden Empire its columns of fire. Wildfire worships her.
 - **The gods of water and fire** — Their worshippers once divided Caerdal.
 - **The god of discovery** — Temples to this god were raised across coastal towns and villages in the Sailing Age.
 - **Constance** — Kierdell has a cathedral dedicated to Constance. Little else is known.
