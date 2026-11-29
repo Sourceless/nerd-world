@@ -23,7 +23,9 @@ Sessions are self-contained, so take only what you need. A mystery doesn't have 
 ## The Conclave of the Lost Light
 *Raised in: [Session One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
+- The Conclave is an order of the Crimson Priests. The Crimson Priests were destroyed in the Great Sacrifice, yet Wildfire was raised in the Conclave. How did it survive, and who else is left?
 - Wildfire comes from the Conclave, and an ancient Conclave vault has just been found. What is the Conclave today, and what was it when the vault was built?
+- Is the Ember Vault from before the Great Sacrifice? Do its books say anything about what happened to the priesthood?
 - What light did they lose, and do they still have other vaults?
 
 ## The Mossroots

@@ -81,7 +81,7 @@ A friendly snake and a former hermit who can call on spirit totems and speak wit
 
 A tall, winged tiefling in red robes, with copper skin, burning gold eyes and long, braided black hair. Wildfire was raised as an acolyte by the priest who took them in after their parents died, and believes they owe that priest their life. They worship **D'Lia**. They believe it is right to help bring about the changes the gods are always working in the world. They judge others harshly, and judge themselves even more harshly. Speaks Common, Draconic and Infernal.
 
-- **Affiliation:** The session notes say Wildfire comes from the Conclave of the Lost Light, the same order whose symbol is carved above the Ember Vault's door. Wildfire's character sheet names the **Crimson Priests**, an order the [Timeline]({{ '/timeline/' | relative_url }}) records as destroyed in the Great Sacrifice.
+- **Affiliation:** Wildfire belongs to the **Conclave of the Lost Light**, an order within the **Crimson Priests**. The [Timeline]({{ '/timeline/' | relative_url }}) records the Crimson Priests as destroyed in the Great Sacrifice. The symbol of the Conclave is carved above the Ember Vault's door.
 - **Session One:** Flew over the bank of the Grey Wash to scout something moving there.
 
 ---
