@@ -9,6 +9,7 @@ players:
   - "Ellie"
   - "Richard"
   - "Ally"
+  - "Lucy"
 location: "Kierdell, the Grey Wash, and the Ash Wastes"
 xp_awarded: 300
 tags: [wayfarers-compact, ash-wastes, ember-vault, goblins, trial]
@@ -22,7 +23,7 @@ Six probationary members of the Wayfarers Compact were sent into the Ash Wastes 
 
 Each member of the party held a letter of trial acceptance from the **Wayfarers Compact**, an adventurers' guild headquartered in Kierdell. They arrived in the city separately over the course of a single day.
 
-Before reporting to the Compact, Wildfire visited the **cathedral of Constance** and took notes. Some parts of the city were closed to them because they lacked the social standing to enter. In Kierdell, only Wayfarers and the city guard may carry weapons. Wayfarers are recognised by a red badge bearing a gold compass wheel.
+Before reporting to the Compact, Lucy's character visited the **cathedral of Constance** and took notes. Some parts of the city were closed to them because they lacked the social standing to enter. In Kierdell, only Wayfarers and the city guard may carry weapons. Wayfarers are recognised by a red badge bearing a gold compass wheel.
 
 ## The Wayfarers Compact
 
@@ -48,13 +49,13 @@ The party spent the evening in the bar talking about family and home. Bruin slep
 
 ## Down the Grey Wash
 
-The next morning, Wildfire went back to the library for more research before the group left from the docks. The journey down the **Grey Wash** took two days. Around midday on the second day, the landscape started to turn grey.
+The next morning, Lucy's character went back to the library for more research before the group left from the docks. The journey down the **Grey Wash** took two days. Around midday on the second day, the landscape started to turn grey.
 
 Something moved on the bank as the party disembarked. Wildfire flew up to look, and another member of the party jumped ashore, but neither of them saw it clearly. The party did find tracks heading roughly in the direction they needed to go, and decided to follow them.
 
 ## Into the Ash Wastes
 
-It took a full day to push through thick scrub. On the first night, Wildfire was on watch and saw a creature watching the camp from a distance. It never came closer. In the morning the party found **two sets of tracks** at that spot, and the tracks suggested both creatures were in poor health.
+It took a full day to push through thick scrub. On the first night, Lucy's character was on watch and saw a creature watching the camp from a distance. It never came closer. In the morning the party found **two sets of tracks** at that spot, and the tracks suggested both creatures were in poor health.
 
 During the second day, an unseen archer fired an arrow and shouted *"Go back!"* That night Jane saw the eyes again. A voice said *"go back"*, and then the watchers disappeared.
 
@@ -82,7 +83,7 @@ The leader was a larger goblin who wanted to know what had happened to the two g
 
 The party promised to ask the Wayfarers Compact to help get the Mossroots out of the Wastes. They then brought the goblins back on their raft.
 
-While inside, Wildfire read through many of the vault's books and learned that the structure was called the **Ember Vault**.
+While inside, Lucy's character read through many of the vault's books and learned that the structure was called the **Ember Vault**.
 
 ## Outcome
 

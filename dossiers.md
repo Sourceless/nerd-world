@@ -28,6 +28,7 @@ The session notes record the players' descriptions and a few character names, bu
 | Ellie | Barbie *(probable)* | A centaur with a sandy-coloured horse half, and very self-assured. |
 | Richard | *Unconfirmed* | A friendly snake. |
 | Ally | Bruin *(probable)* | A large brown bear. |
+| Lucy | *Unconfirmed* | Not described in the notes. Lucy wrote the Session One notes. |
 
 ### Bruin
 *A large brown bear. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
@@ -44,16 +45,21 @@ The session notes record the players' descriptions and a few character names, bu
 *A tall, winged red tiefling in red robes. Played by Laurence. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
 
 - Comes from the Conclave of the Lost Light, the same order whose symbol is carved above the Ember Vault's door.
-- Visited the cathedral of Constance and the Compact library before the journey.
-- Carries four throwing daggers.
 - Flew over the bank of the Grey Wash to scout something moving there.
-- On watch during the first night in the Ash Wastes, spotted a creature watching the camp.
-- Read the vault's books and learned the name *Ember Vault*.
 
 ### Jane
 *A pale human. Probably played by Emma. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
 
 - Saw the watching eyes during the second night in the Ash Wastes and heard them say *"go back."*
+
+### Lucy's Character
+*Name and description unconfirmed. Played by Lucy, who wrote the Session One notes. Sessions: [One]({{ '/sessions/2026/11/21/session-one-the-ember-vault/' | relative_url }})*
+
+- Visited the cathedral of Constance before reporting to the Compact, and went back to the Compact library for more research on the morning they left.
+- Carries four throwing daggers.
+- On watch during the first night in the Ash Wastes, spotted a creature watching the camp.
+- Heard noises inside the Ember Vault before the rest of the party did.
+- Read the vault's books and learned the name *Ember Vault*.
 
 ---
 
