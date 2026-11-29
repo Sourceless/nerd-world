@@ -22,7 +22,7 @@ The session notes record the players' descriptions and a few character names, bu
 
 | Player | Character | Description |
 |---|---|---|
-| Marc | Ash Walker | A muscular goliath who wears a helmet. |
+| Marc | Ashwalker | A muscular goliath who wears a helmet. |
 | Emma | Jane *(probable)* | A pale human. |
 | Laurence | Wildfire | A tall red tiefling in red robes, from the Conclave of the Lost Light. |
 | Ellie | Barbie *(probable)* | A centaur with a sandy-coloured horse half, and very self-assured. |
@@ -30,7 +30,7 @@ The session notes record the players' descriptions and a few character names, bu
 | Ally | Bruin *(probable)* | A large brown bear. |
 | Lucy | *Unconfirmed* | Not described in the notes. Lucy wrote the Session One notes. |
 
-### Ash Walker
+### Ashwalker
 *A muscular goliath who wears a helmet. Played by Marc. Sessions: [One]({{ '/sessions/2026/11/15/session-one-the-ember-vault/' | relative_url }})*
 
 - Jumped ashore from the boat to look for whatever was moving on the bank of the Grey Wash, but didn't spot it.
